@@ -28,3 +28,6 @@ The realname the bot will use, i.e; "Yo, wassup?"
 
 ### CHANNELS
 A Python list of channels, minus the "#" at the beginning.
+
+### OWNER
+The nickname of the owner.
