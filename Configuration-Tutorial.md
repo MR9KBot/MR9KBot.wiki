@@ -3,6 +3,7 @@ This tutorial will teach you to set up the config.py file MR9KBot needs to log i
 
 ## Step 1: Create config.py
 Run:
+
     cp config-skel.py config.py
 
 ## Step 2: Editing the configuration
